@@ -1,0 +1,63 @@
+
+#services {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+background-image: url(images/background.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+color: white;
+padding: 1rem;
+}
+
+.servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px
+}
+
+.container_servicos {
+    padding: 2rem;
+    display: flex;
+}
+
+.container_servicos h1 {
+    text-align: center;
+}
+
+
+.botao_services {
+    border: none;
+    border-radius: 13px;
+    padding: 0.4rem;
+    color: white;
+    background-color: rgba(91,103,217);
+    cursor: pointer;
+}
+
+.card {
+    width: 200px;
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border:2px solid #1d2538 ;
+    border-radius: 15px;
+    padding: 1rem;
+    gap: 0.3rem;
+    
+}
+
+.card h2 {
+    font-size: 1.1rem;
+}
+
+
+i {
+    font-size: 70px;
+    color: rgba(91,103,217);
+}

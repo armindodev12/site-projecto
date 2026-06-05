@@ -1,0 +1,22 @@
+
+#about_us {
+display: flex;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+background-image: url(images/background.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+color: white;
+}
+
+.container_sobre {
+    border:2px solid #1d2538 ;
+    padding: 3rem;
+    border-radius: 13px;
+}
+
+.sobre p {
+ margin-left: 0;
+}

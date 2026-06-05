@@ -1,0 +1,137 @@
+
+*{
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#contact_us {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background-image: url(images/background.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+color: white;
+flex-direction: column;
+}
+
+.contactos {
+    border:2px solid #1d2538 ;
+    width: 650px;
+    height :400px;
+    border-radius: 15px;
+    padding: 2rem;
+}
+
+#contactos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    
+}
+
+input {
+    border: none;
+    border: 1px solid rgb(45, 45, 95);
+    width: 250px;
+    height: 30px;
+    border-radius: 13px;
+    background-color: transparent;
+    padding: 0.5rem;
+    color: white;
+}
+
+textarea {
+    border: none;
+    border: 1px solid rgb(45, 45, 95);
+    width: 250px;
+    width: 250px;
+    height: 100px;
+    border-radius: 13px;
+    background-color: transparent;
+    padding: 0.5rem;
+    color: white;
+}
+
+#form {
+    border-right:2px solid #1d2538 ;
+    
+
+}
+
+#botao_form {
+    background: rgba(91,103,217);
+    border: none;
+    border-radius: 13px;
+    color: white;
+    cursor: pointer;
+    padding: 0.5rem;
+
+}
+
+
+.icones {
+    padding: 0.1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.icone {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: white;
+   
+}
+
+.icone i {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(91,103,217);
+    color: white;
+    font-size: 18px;
+    box-shadow: 0 0 15px  rgba(91,103,217,0.507);
+}
+
+.texto_form h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.texto_form h4 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 100;
+}
+
+.texto_form {
+  margin-bottom: 20px;
+}
+
+
+#imagem {
+    width: 130px;
+}
+
+#imagem img {
+    border-radius: 13px;
+    width: 100%;
+}
+
+#contacts_dualstack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    justify-content: center;
+    
+}
